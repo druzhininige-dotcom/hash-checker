@@ -1,0 +1,20 @@
+{
+  "name": "Хеш-чекер — MD5, SHA, CRC32",
+  "short_name": "Хеш-чекер",
+  "description": "Проверка контрольных сумм: MD5, SHA-1, SHA-256, SHA-384, SHA-512, CRC32. Без интернета.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070b16",
+  "theme_color": "#070b16",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
